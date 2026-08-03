@@ -1,0 +1,6 @@
+
+train: /content/drive/MyDrive/Yolo_Traning_org/dataset_seg/train
+val: /content/drive/MyDrive/Yolo_Traning_org/dataset_seg/val
+nc: 1  # Number of classes
+names: ['human'] # Class names
+
